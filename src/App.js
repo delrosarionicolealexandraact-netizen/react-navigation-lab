@@ -1,7 +1,6 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.min.css';
 
-// Pages
 function About() {
   return <h2>About Page</h2>;
 }
@@ -48,7 +47,6 @@ function Home() {
   );
 }
 
-// App component
 export default function App() {
   return (
     <BrowserRouter>
